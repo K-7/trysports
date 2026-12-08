@@ -18,6 +18,10 @@ export const seo = {
     description:
       'Tell Trysports about your tournament, marathon or sports day. Send an enquiry and we will get back to you with a plan for your event.',
   },
+  '/404': {
+    title: 'Page not found | Trysports',
+    description: 'This page could not be found. Head back to the Trysports home page.',
+  },
 }
 
 export function organizationJsonLd() {
