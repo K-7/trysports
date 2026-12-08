@@ -1,4 +1,4 @@
-import { SPORTS } from '../../data/sports.js'
+import { SPORTS, MORE_SPORTS } from '../../data/sports.js'
 import Section from '../ui/Section.jsx'
 import SectionHeading from '../ui/SectionHeading.jsx'
 import Reveal from '../ui/Reveal.jsx'
@@ -34,6 +34,16 @@ export default function SportsGrid() {
           </Reveal>
         ))}
       </div>
+
+      <Reveal as="p" className="mt-10 text-mist">
+        <span className="kicker mr-3">Also</span>
+        {MORE_SPORTS.map((name, i) => (
+          <span key={name} className="text-bone">
+            {name}
+            {i < MORE_SPORTS.length - 1 && <span className="mx-2 text-volt">/</span>}
+          </span>
+        ))}
+      </Reveal>
     </Section>
   )
 }

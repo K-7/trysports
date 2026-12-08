@@ -19,7 +19,7 @@ const EMPTY = {
 }
 
 const inputClass =
-  'w-full border-0 border-b border-line bg-transparent px-0 py-3 text-bone placeholder:text-mist/60 ' +
+  'w-full border-0 border-b border-mist/50 bg-transparent px-0 py-3 text-bone placeholder:text-mist/60 ' +
   'transition-colors focus:border-volt focus:outline-none'
 
 function Field({ id, label, error, children }) {

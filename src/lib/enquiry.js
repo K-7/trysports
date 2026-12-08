@@ -1,4 +1,7 @@
-import { BRAND, EMAIL, WHATSAPP, PHONE_E164, isPhoneConfigured } from '../data/site.js'
+import { BRAND, EMAIL, PHONE_E164, isPhoneConfigured } from '../data/site.js'
+
+/** wa.me form of the configured number: digits only, no '+'. */
+const waNumber = () => PHONE_E164.replace(/\D/g, '')
 
 /** Strips formatting from a typed phone number, preserving a leading '+'. */
 export function normalisePhone(value = '') {
@@ -67,7 +70,7 @@ export function buildEnquiryMessage(fields = {}) {
 }
 
 export function buildWhatsAppUrl(fields = {}) {
-  return `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(buildEnquiryMessage(fields))}`
+  return `https://wa.me/${waNumber()}?text=${encodeURIComponent(buildEnquiryMessage(fields))}`
 }
 
 export function buildMailtoUrl(fields = {}) {
@@ -86,7 +89,7 @@ export const telHref = () => (isPhoneConfigured() ? `tel:${PHONE_E164}` : null)
 
 export const whatsappHref = (text = '') =>
   isPhoneConfigured()
-    ? `https://wa.me/${WHATSAPP}${text ? `?text=${encodeURIComponent(text)}` : ''}`
+    ? `https://wa.me/${waNumber()}${text ? `?text=${encodeURIComponent(text)}` : ''}`
     : null
 
 /**

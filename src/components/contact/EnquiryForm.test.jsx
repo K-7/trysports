@@ -23,6 +23,11 @@ async function fillValid(user) {
 }
 
 describe('EnquiryForm', () => {
+  it('draws a field boundary that meets non-text contrast (3:1)', () => {
+    renderWithRouter(<EnquiryForm />)
+    expect(screen.getByLabelText(/your name/i).className).toContain('border-mist/50')
+  })
+
   it('blocks submission and reports errors when required fields are empty', async () => {
     const user = userEvent.setup()
     renderWithRouter(<EnquiryForm />)

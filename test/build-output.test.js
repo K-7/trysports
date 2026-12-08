@@ -60,6 +60,14 @@ describe.runIf(distExists)('build output', () => {
     expect(await read('about/index.html')).not.toContain('application/ld+json')
   })
 
+  it('falls back to visible content if the JS bundle never loads', async () => {
+    const html = await read('index.html')
+    expect(html).toContain('__ready')
+    expect(html).toMatch(/setTimeout/)
+    const bundle = html.match(/\/assets\/app-[^"]+\.js/)[0]
+    expect(await read(bundle.slice(1))).toContain('__ready')
+  })
+
   it('serves the custom 404 page', async () => {
     expect(await read('404.html')).toContain('This page could not be found')
   })

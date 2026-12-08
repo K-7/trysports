@@ -1,7 +1,7 @@
 /**
  * Single source of truth for business identity and contact details.
  *
- * The phone constants drive tel: links, wa.me links, the WhatsApp button, the
+ * The phone constants drive (wa.me numbers are derived from PHONE_E164) tel: links, wa.me links, the WhatsApp button, the
  * footer and the Organization JSON-LD. Change the number here and nowhere else.
  * While PHONE_E164 contains an "x", the UI ships no dead tel:/wa.me links and
  * the enquiry form falls back to email.
@@ -13,7 +13,6 @@ export const TAGLINE = 'Multisports event management'
 // TODO(client): real phone number
 export const PHONE_E164 = '+91XXXXXXXXXX'
 export const PHONE_DISPLAY = '+91 XXXXX XXXXX'
-export const WHATSAPP = '91XXXXXXXXXX' // wa.me form: country code, no '+'
 
 // TODO(client): confirm the contact email address
 export const EMAIL = 'contact@trysports.in'

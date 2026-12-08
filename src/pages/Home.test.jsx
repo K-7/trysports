@@ -24,8 +24,9 @@ describe('Home', () => {
     SPORTS.forEach(({ name }) => {
       expect(within(grid).getByRole('heading', { name })).toBeInTheDocument()
     })
+    // Visible to assistive tech too, not only inside the aria-hidden marquee.
     MORE_SPORTS.forEach((name) => {
-      expect(container.textContent).toContain(name)
+      expect(within(grid).getByText(name)).toBeInTheDocument()
     })
   })
 

@@ -16,6 +16,11 @@
          to a static page rather than a blank one. -->
     <script>
       document.documentElement.classList.add('js')
+      // If the app bundle never runs (flaky network, blocker), un-hide content.
+      // main.jsx sets window.__ready as soon as the bundle executes.
+      setTimeout(function () {
+        if (!window.__ready) document.documentElement.classList.remove('js')
+      }, 4000)
     </script>
   </head>
   <body class="bg-pitch text-bone">
