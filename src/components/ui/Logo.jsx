@@ -1,27 +1,35 @@
 import { BRAND } from '../../data/site.js'
 
 /**
- * PLACEHOLDER LOGO. TODO(client): replace with the real Trysports logo.
+ * The Trysports logo. Every usage (header, menu, footer) goes through here.
  *
- * To swap: drop the file in public/brand/ (e.g. logo.svg) and change the body
- * of this component to render `<img src="/brand/logo.svg" alt={BRAND} />`.
- * Every usage (header, menu, footer) goes through this one component.
+ * Assets live in public/brand/, generated from the master file public/logo.png
+ * (trimmed and resized to 600px wide):
+ *   logo-light.*  red mark, bone "SPORTS": for the site's dark backgrounds
+ *   logo.*        original colours (black "SPORTS"): for light backgrounds
  *
- * variant="mark"     the square mark only
- * variant="wordmark" mark plus the TRYSPORTS wordmark
+ * Height is set by the caller via className (default scales up from mobile);
+ * width follows from the intrinsic aspect ratio, so nothing shifts on load.
  */
-export default function Logo({ variant = 'wordmark', className = '' }) {
+const WIDTH = 600
+const HEIGHT = 294
+
+export default function Logo({ tone = 'light', className = 'h-11 sm:h-12', eager = false }) {
+  const base = tone === 'dark' ? '/brand/logo' : '/brand/logo-light'
+
   return (
-    <span className={`inline-flex items-center gap-3 ${className}`}>
-      <svg viewBox="0 0 64 64" className="h-9 w-9 shrink-0" role="img" aria-label={BRAND}>
-        <rect width="64" height="64" rx="12" fill="var(--color-volt)" />
-        <path d="M14 16h36v10H37v26H27V26H14z" fill="var(--color-pitch)" />
-      </svg>
-      {variant === 'wordmark' && (
-        <span className="font-display text-2xl leading-none font-extrabold tracking-[0.08em] text-bone uppercase">
-          Try<span className="text-volt">sports</span>
-        </span>
-      )}
-    </span>
+    <picture className="inline-block shrink-0">
+      <source srcSet={`${base}.webp`} type="image/webp" />
+      <img
+        src={`${base}.png`}
+        alt={BRAND}
+        width={WIDTH}
+        height={HEIGHT}
+        loading={eager ? 'eager' : 'lazy'}
+        decoding="async"
+        className={`block w-auto max-w-full select-none ${className}`}
+        draggable="false"
+      />
+    </picture>
   )
 }

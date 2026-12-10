@@ -64,7 +64,7 @@ export default function MobileMenu({ open, onClose }) {
       className="fixed inset-0 z-[60] flex flex-col bg-pitch md:hidden"
     >
       <div className="flex items-center justify-between border-b border-line px-6 py-4">
-        <Logo />
+        <Logo className="h-11" />
 
         <button
           ref={closeRef}

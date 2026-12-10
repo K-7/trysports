@@ -37,7 +37,7 @@ export default function Header() {
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 sm:px-8">
           <Link to="/" aria-label={`${BRAND} home`}>
-            <Logo />
+            <Logo eager />
           </Link>
 
           <nav className="hidden items-center gap-10 md:flex" aria-label="Primary">

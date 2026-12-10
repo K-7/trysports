@@ -11,7 +11,7 @@ export default function Footer() {
     <footer className="border-t border-line bg-carbon px-6 py-16 sm:px-8">
       <div className="mx-auto grid max-w-7xl gap-12 md:grid-cols-[1.4fr_1fr_1fr]">
         <div>
-          <Logo />
+          <Logo className="h-14 sm:h-16" />
           <p className="mt-5 max-w-sm text-mist">
             {TAGLINE}. Tournaments, leagues, marathons and sports days, run end to end from Coorg.
           </p>

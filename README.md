@@ -36,7 +36,6 @@ Search the source for `TODO(client)`. The main ones:
 
 | What | Where |
 |---|---|
-| Logo (currently a placeholder mark) | `src/components/ui/Logo.jsx`, `public/brand/favicon.svg` |
 | Phone, WhatsApp, email, address, socials | `src/data/site.js` |
 | Photos (free Unsplash placeholders) | `src/data/images.js`, `src/data/sports.js` |
 | Stats numbers | `src/data/stats.js` |
@@ -49,10 +48,18 @@ While the phone number is a placeholder (`+91XXXXXXXXXX`), no `tel:` or
 WhatsApp links are rendered and the enquiry form opens an email instead. Fill in
 the real number in `site.js` and they all switch on.
 
-## Swapping the logo
+## Logo
 
-Put the file in `public/brand/` and change the body of `Logo.jsx` to render an
-`<img>`. Header, mobile menu and footer all use that one component.
+The master file is `public/logo.png`. The site uses web-sized copies in
+`public/brand/` (600px wide, trimmed):
+
+- `logo-light.{webp,png}`: "SPORTS" recoloured to bone, for the dark site background
+- `logo.{webp,png}`: original colours, for light backgrounds (`<Logo tone="dark" />`)
+- `favicon-48.png`, `apple-touch-icon.png`: logo on a dark square
+
+Header, mobile menu and footer all render `src/components/ui/Logo.jsx`; pass a
+height class to resize it (e.g. `<Logo className="h-14" />`). If the logo
+changes, regenerate these files from the new master.
 
 ## Editing content
 
