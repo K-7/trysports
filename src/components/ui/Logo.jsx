@@ -5,7 +5,9 @@ import { BRAND } from '../../data/site.js'
  *
  * Assets live in public/brand/, generated from the master file public/logo.png
  * (trimmed and resized to 600px wide):
- *   logo-light.*  red mark, bone "SPORTS": for the site's dark backgrounds
+ *   logo-volt.*   volt (#c6ff00) mark, bone "SPORTS": matches the site theme,
+ *                 used on the dark backgrounds (default)
+ *   logo-light.*  client's original red mark, bone "SPORTS" (kept for reference)
  *   logo.*        original colours (black "SPORTS"): for light backgrounds
  *
  * Height is set by the caller via className (default scales up from mobile);
@@ -14,8 +16,8 @@ import { BRAND } from '../../data/site.js'
 const WIDTH = 600
 const HEIGHT = 294
 
-export default function Logo({ tone = 'light', className = 'h-11 sm:h-12', eager = false }) {
-  const base = tone === 'dark' ? '/brand/logo' : '/brand/logo-light'
+export default function Logo({ tone = 'light', className = 'h-12 sm:h-14', eager = false }) {
+  const base = tone === 'dark' ? '/brand/logo' : '/brand/logo-volt'
 
   return (
     <picture className="inline-block shrink-0">
