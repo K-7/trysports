@@ -19,15 +19,15 @@ export const EMAIL = 'contact@trysports.in'
 export const SITE_URL = 'https://trysports.in'
 export const SITE_DISPLAY = 'trysports.in'
 
-// TODO(client): exact address / town within Coorg
+// TODO(client): exact address within Bangalore
 export const ADDRESS = {
-  locality: 'Coorg',
+  locality: 'Bangalore',
   region: 'Karnataka',
   country: 'India',
   countryCode: 'IN',
 }
 
-export const ADDRESS_LINE = 'Coorg (Kodagu), Karnataka, India'
+export const ADDRESS_LINE = 'Bangalore, Karnataka, India'
 
 export const isPhoneConfigured = () => !/x/i.test(PHONE_E164)
 

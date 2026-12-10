@@ -1,7 +1,7 @@
 // TODO(client): replace with the real Trysports story, founding year and team.
 export const STORY = [
-  'Trysports is a multisports event management company based in Coorg. We plan and run tournaments, leagues, marathons, corporate sports days and school meets, so organisers can focus on the sport while we handle everything around it.',
-  'Coorg is a place built for the outdoors: open grounds, cool air and a deep love of sport. We bring professional event discipline to that setting, from the first enquiry to the final presentation.',
+  'Trysports is a multisports event management company. We plan and run tournaments, leagues, marathons, corporate sports days and school meets, so organisers can focus on the sport while we handle everything around it.',
+  'Every event deserves clear fixtures, safe venues and a crew that keeps things moving. We bring professional event discipline to every brief, from the first enquiry to the final presentation.',
 ]
 
 export const VALUES = [

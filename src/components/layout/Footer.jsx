@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import { BRAND, TAGLINE, NAV, EMAIL, ADDRESS_LINE, SOCIALS, PHONE_DISPLAY } from '../../data/site.js'
+import { BRAND, TAGLINE, NAV, EMAIL, SOCIALS, PHONE_DISPLAY } from '../../data/site.js'
 import { telHref } from '../../lib/enquiry.js'
 import Logo from '../ui/Logo.jsx'
 import Icon from '../ui/Icon.jsx'
@@ -13,7 +13,7 @@ export default function Footer() {
         <div>
           <Logo className="h-14 sm:h-16" />
           <p className="mt-5 max-w-sm text-mist">
-            {TAGLINE}. Tournaments, leagues, marathons and sports days, run end to end from Coorg.
+            {TAGLINE}. Tournaments, leagues, marathons and sports days, run end to end.
           </p>
         </div>
 
@@ -33,10 +33,6 @@ export default function Footer() {
         <div>
           <p className="kicker">Get in touch</p>
           <ul className="mt-5 space-y-3 text-bone">
-            <li className="flex items-start gap-3">
-              <Icon name="location" className="mt-1.5 w-4 text-volt" />
-              {ADDRESS_LINE}
-            </li>
             <li>
               <a href={`mailto:${EMAIL}`} className="flex items-start gap-3 break-all hover:text-volt">
                 <Icon name="envelope" className="mt-1.5 w-4 shrink-0 text-volt" />

@@ -4,14 +4,14 @@ export const DEFAULT_OG_IMAGE = `${SITE_URL}/og-default.jpg`
 
 export const seo = {
   '/': {
-    title: 'Trysports | Multisports Event Management in Coorg',
+    title: 'Trysports | Multisports Event Management',
     description:
-      'Trysports plans and runs tournaments, leagues, marathons, corporate sports days and school meets across Coorg and Karnataka. End-to-end multisports event management.',
+      'Trysports plans and runs tournaments, leagues, marathons, corporate sports days and school meets across Karnataka. End-to-end multisports event management.',
   },
   '/about': {
-    title: 'About Trysports | Sports Event Management, Coorg',
+    title: 'About Trysports | Sports Event Management',
     description:
-      'Meet Trysports, a Coorg-based multisports event management company. Our story, our values and how we deliver sports events people remember.',
+      'Meet Trysports, a multisports event management company. Our story, our values and how we deliver sports events people remember.',
   },
   '/contact': {
     title: 'Contact Trysports | Plan Your Sports Event',
@@ -31,7 +31,7 @@ export function organizationJsonLd() {
     name: BRAND,
     url: SITE_URL,
     email: EMAIL,
-    areaServed: 'Coorg, Karnataka, India',
+    areaServed: 'Karnataka, India',
     address: {
       '@type': 'PostalAddress',
       addressLocality: ADDRESS.locality,

@@ -18,8 +18,8 @@ export const WHY_US = [
     body: 'A tight on-ground crew that keeps the event on time from first whistle to last.',
   },
   {
-    title: 'Built for Coorg',
+    title: 'Built for Karnataka',
     icon: faTrophy,
-    body: 'Local knowledge of grounds, terrain and suppliers across Coorg and Karnataka.',
+    body: 'Local knowledge of grounds, terrain and suppliers across Karnataka.',
   },
 ]

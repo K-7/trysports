@@ -18,9 +18,8 @@ describe('About', () => {
     )
   })
 
-  it('mentions Coorg and links to /contact', () => {
-    const { container } = renderWithRouter(<About />)
-    expect(container.textContent).toContain('Coorg')
+  it('links to /contact', () => {
+    renderWithRouter(<About />)
     const links = screen.getAllByRole('link')
     expect(links.some((a) => a.getAttribute('href') === '/contact')).toBe(true)
   })

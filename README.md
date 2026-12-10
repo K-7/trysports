@@ -1,7 +1,7 @@
 # Trysports
 
 Marketing site for Trysports, a multisports event management company based in
-Coorg, Karnataka. Pages: Home, About, Contact (plus a 404).
+Bangalore, Karnataka. Pages: Home, About, Contact (plus a 404).
 
 React + Vite + Tailwind v4, prerendered to static HTML with `vite-react-ssg`,
 deployed on Cloudflare Pages. Same toolchain as the Ainora Hospitality site.

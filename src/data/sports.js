@@ -2,14 +2,20 @@ import {
   faFutbol,
   faPersonRunning,
   faPersonBiking,
-  faPersonSwimming,
-  faBasketball,
+  faHockeyPuck,
+  faTableTennisPaddleBall,
   faStopwatch,
 } from '@fortawesome/free-solid-svg-icons'
 import { unsplash } from './images.js'
 
 // TODO(client): confirm which sports Trysports actually delivers.
 export const SPORTS = [
+  {
+    name: 'Hockey',
+    icon: faHockeyPuck,
+    blurb: 'Turf tournaments and club leagues with umpires, fixtures and results.',
+    image: { src: unsplash('1541983663620-7571a820610c', 900), alt: 'A hockey player in red winding up to strike the ball on a turf pitch' },
+  },
   {
     name: 'Football',
     icon: faFutbol,
@@ -25,20 +31,14 @@ export const SPORTS = [
   {
     name: 'Cycling',
     icon: faPersonBiking,
-    blurb: 'Closed-route races and rides through the hills of Coorg.',
+    blurb: 'Closed-route races and rides along scenic hill roads.',
     image: { src: unsplash('1517649763962-0c623066013b', 900), alt: 'A pack of cyclists racing along a country road' },
   },
   {
-    name: 'Swimming',
-    icon: faPersonSwimming,
-    blurb: 'Pool meets with lane management, officials and results.',
-    image: { src: unsplash('1530549387789-4c1017266635', 900), alt: 'A swimmer mid butterfly stroke in a lit pool' },
-  },
-  {
-    name: 'Basketball',
-    icon: faBasketball,
-    blurb: 'Three-on-three streetball and full-court tournaments.',
-    image: { src: unsplash('1546519638-68e109498ffc', 900), alt: 'A basketball dropping through a hoop in a dark arena' },
+    name: 'Badminton',
+    icon: faTableTennisPaddleBall,
+    blurb: 'Singles, doubles and club open tournaments with draws, umpires and scoring.',
+    image: { src: unsplash('1722087642932-9b070e9a066e', 900), alt: 'A badminton player in red leaping high for a smash on an indoor court' },
   },
   {
     name: 'Athletics',
@@ -49,4 +49,4 @@ export const SPORTS = [
 ]
 
 // TODO(client): sports without a photo yet; shown in the marquee only.
-export const MORE_SPORTS = ['Cricket', 'Kabaddi', 'Volleyball', 'Badminton']
+export const MORE_SPORTS = ['Cricket', 'Kabaddi', 'Volleyball']

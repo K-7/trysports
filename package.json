@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "description": "Trysports: multisports event management, Coorg.",
+  "description": "Trysports: multisports event management, Bangalore.",
   "scripts": {
     "dev": "vite",
     "build": "vite-react-ssg build && node scripts/postbuild.mjs",

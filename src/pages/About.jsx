@@ -4,10 +4,8 @@ import Section from '../components/ui/Section.jsx'
 import SectionHeading from '../components/ui/SectionHeading.jsx'
 import Reveal from '../components/ui/Reveal.jsx'
 import CtaBand from '../components/home/CtaBand.jsx'
-import Icon from '../components/ui/Icon.jsx'
 import { STORY, VALUES } from '../data/about.js'
 import { ABOUT } from '../data/images.js'
-import { ADDRESS_LINE } from '../data/site.js'
 
 export default function About() {
   return (
@@ -16,7 +14,7 @@ export default function About() {
       <PageHero
         eyebrow="About Trysports"
         title="Sport is our business. Your event is our game."
-        lead="A multisports event management company from the hills of Coorg."
+        lead="A multisports event management company built around game day."
       />
 
       <Section>
@@ -38,10 +36,6 @@ export default function About() {
                 </Reveal>
               ))}
             </div>
-            <Reveal className="mt-8 flex items-center gap-3 text-bone">
-              <Icon name="location" className="text-volt" aria-hidden="true" />
-              <span>Based in {ADDRESS_LINE}</span>
-            </Reveal>
           </div>
         </div>
       </Section>

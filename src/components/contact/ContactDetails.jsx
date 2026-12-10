@@ -61,8 +61,8 @@ export default function ContactDetails() {
       {/* TODO(client): point the map at the exact office or ground */}
       <div className="mt-12 aspect-[4/3] w-full overflow-hidden border border-line">
         <iframe
-          title={`${BRAND} location: Coorg, Karnataka`}
-          src="https://www.google.com/maps?q=Coorg,+Karnataka&output=embed"
+          title={`${BRAND} location: Bangalore, Karnataka`}
+          src="https://www.google.com/maps?q=Bangalore,+Karnataka&output=embed"
           loading="lazy"
           referrerPolicy="no-referrer-when-downgrade"
           className="h-full w-full grayscale invert-[0.9] contrast-[0.9]"
